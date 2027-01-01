@@ -11,7 +11,7 @@ categories  = ["command-line-utilities", "compression"]
 [dependencies]
 anyhow  = "1"
 clap    = { version = "4.6", features = ["derive"] }
-once-fn = "0.2"
+once-fn = "0.3"
 rfd     = "0.17"
 tempfile = "3"
 windows = { version = "0.62", features = ["Win32_Storage_FileSystem"] }

@@ -14,7 +14,7 @@ clap    = { version = "4.6", features = ["derive"] }
 once-fn = "0.2"
 rfd     = "0.17"
 tempfile = "3"
-windows = { version = "0.62", features = ["Win32_Storage_FileSystem"] }
+windows = { version = "0.101", features = ["Win32_Storage_FileSystem"] }
 winreg  = "0.56"
 zstd    = "0.13"
 

@@ -16,12 +16,12 @@ rfd     = "0.17"
 tempfile = "3"
 windows = { version = "0.62", features = ["Win32_Storage_FileSystem"] }
 winreg  = "0.56"
-zstd    = "0.13"
+zstd    = "0.14"
 
 [dev-dependencies]
 
 [build-dependencies]
-zstd = "0.13"
+zstd = "0.14"
 
 [lints.clippy]
 all                     = { level = "warn", priority = -1 }
